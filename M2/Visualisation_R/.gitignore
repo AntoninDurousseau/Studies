@@ -1,0 +1,20 @@
+﻿# Data files
+data/
+*.RData
+*.rds
+*.csv
+*.xlsx
+*.xls
+
+# IDE & Caches
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+*.swp

@@ -1,28 +1,66 @@
-.Rproj.user
+ï»¿# Data files - Privacy & Storage
+*.csv
+*.xlsx
+*.xls
+*.RData
+*.rds
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Large datasets
+data/
+datasets/
+raw_data/
+*.zip
+*.tar.gz
+*.rar
+
+# IDE & Environment
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# R
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+*.Rproj
 
-.venv
-
-.txt
-
-.git 
-.gitignore
-
-
-.venv/
-.venv-*/
-venv/
-env/
-
-.vscode
-
-__pycache__/
-*.pyc
-
-
+# Jupyter
 .ipynb_checkpoints/
-# Données SIG lourdes (>50 Mo)
-M2/Enjeux_Climatique/BDTOPO_3-5_TOUSTHEMES_SHP_LAMB93_D075_2026-09-15/
-M2/Enjeux_Climatique/tri_2020_sig_di_75/
+*.ipynb_checkpoints
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
