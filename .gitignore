@@ -28,6 +28,8 @@ raw_data/
 *~
 .env
 .env.local
+.claude
+.gitignore
 
 # Python
 __pycache__/
