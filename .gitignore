@@ -28,6 +28,9 @@ raw_data/
 *~
 .env
 .env.local
+
+# Claude Code (local skills/plugins)
+.claude/
 .claude
 .gitignore
 
