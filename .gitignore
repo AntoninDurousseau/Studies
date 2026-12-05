@@ -10,6 +10,19 @@
 *.pickle
 *.npy
 *.npz
+*.pdf
+*.html
+
+# Database
+*.cpg
+*.dbf
+*.shp
+*.shx
+*.sbn
+*.sbx
+*.html
+*.xml
+*.prj
 
 # Large datasets
 data/
@@ -62,8 +75,10 @@ npm-debug.log
 yarn-error.log
 
 # OS
-Thumbs.db
 .DS_Store
+Thumbs.db
+*~
+*.swp
 
 # Temporary files
 *.tmp
